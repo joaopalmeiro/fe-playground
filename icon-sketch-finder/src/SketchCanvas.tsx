@@ -149,6 +149,14 @@ function draw(canvas: HTMLCanvasElement, strokes: Strokes): void {
   }
 }
 
+// Custom cursors defined as theme variables in `index.css`.
+function cursorClass(isEraser: boolean): string {
+  if (isEraser) {
+    return "cursor-kenney-drawing-eraser";
+  }
+  return "cursor-kenney-drawing-pen";
+}
+
 function SketchCanvas({ strokes, isEraser, onStrokesChange }: SketchCanvasProps): JSX.Element {
   const canvasRef = useRef<HTMLCanvasElement>(null),
     // Previous pointer sample: the eraser sweeps from there to the current one.
@@ -189,6 +197,7 @@ function SketchCanvas({ strokes, isEraser, onStrokesChange }: SketchCanvasProps)
       width={CANVAS_SIZE}
       height={CANVAS_SIZE}
       aria-label="Sketch area"
+      className={cursorClass(isEraser)}
       onPointerDown={handlePointer}
       onPointerMove={handlePointerMove}
     />
