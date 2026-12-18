@@ -12,6 +12,7 @@
   },
   "rules": {
     "func-style": ["error", "declaration"],
+    "id-length": ["error", { "exceptions": ["x", "y"] }],
     "import/no-default-export": "off",
     "no-duplicate-imports": ["error", { "allowSeparateTypeImports": true }],
     "react/jsx-filename-extension": ["error", { "extensions": ["tsx"] }],

@@ -1,7 +1,6 @@
 @import "tailwindcss";
 
 @theme {
-  /* Hotspots: the pen's tip and the middle of the eraser's tip (both point to the top-left). */
   --cursor-kenney-drawing-pen: url("/drawing_pen.svg") 4 4, default;
   --cursor-kenney-drawing-eraser: url("/drawing_eraser.svg") 8 8, default;
 }
