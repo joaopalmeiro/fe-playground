@@ -25,7 +25,7 @@ function App(): JSX.Element {
         <h1 className="text-lg font-semibold">WebGazer.js demo</h1>
         <p>
           Start the tracker and allow camera access. To calibrate, look at the mouse pointer and click about 5 times on
-          each square and in each corner. WebGazer learns from every click and mouse move.
+          each square and in each corner.
         </p>
         <Controls status={status} onStart={start} onTogglePause={togglePause} onReset={handleReset} />
         <Stats status={status} errorMessage={errorMessage} gaze={gaze} activeTarget={activeTarget} dwell={dwell} />
